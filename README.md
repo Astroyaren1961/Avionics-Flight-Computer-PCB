@@ -82,6 +82,7 @@ UART directions are named from the STM32 side (UART2_TX is the MCU transmit line
 - `Avionics_Flight_Computer_gerber.zip` - Gerber and drill files for fabrication
 - `pcb_top.png`, `pcb_bottom.png`, `pcb_angle.png` - 3D renders
 - `RevA1/` - Rev A1, reviewed and modified with help from two engineers (see `RevA1/README.md`)
+- `Avionics_Flight_Computer_RevA1_2026-11-28.zip` - Rev A1, reviewed and modified with help from two engineers (contains its own README with the change log)
 
 ## Known Limitations (ideas for the next revision)
 
