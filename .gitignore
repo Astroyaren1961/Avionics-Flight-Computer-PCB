@@ -1,0 +1,9 @@
+_yedek_*/
+RevB_taslak/out/
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+~*
+_autosave-*
+__pycache__/

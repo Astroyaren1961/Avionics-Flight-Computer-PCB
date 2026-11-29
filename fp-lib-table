@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Connector_AFC")(type "KiCad")(uri "${KIPRJMOD}/Connector_AFC.pretty")(options "")(descr "Avionics Flight Computer project footprints"))
+)
