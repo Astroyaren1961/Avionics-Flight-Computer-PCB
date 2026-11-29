@@ -89,3 +89,4 @@ UART directions are named from the STM32 side (UART2_TX is the MCU transmit line
 3. J1 has a single chip-select line (PA4), so an accelerometer and a flash chip cannot both be used on J1 at the same time.
 4. J3 breaks out only UART, 3.3 V and GND. The E220 module's mode pins (M0/M1) and AUX are not connected to the MCU. Check the module's supply range and peak transmit current in its datasheet, since the board provides 3.3 V only.
 5. The input capacitor C2 is 100 uF. The LM2596 datasheet's typical application uses a larger value, so it can be increased in a later revision.
+6. The BNO055 SDA/SCL pins are swapped on Rev A (found in engineering review, fixed in Rev A1).
