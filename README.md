@@ -91,5 +91,5 @@ UART directions are named from the STM32 side (UART2_TX is the MCU transmit line
 4. J3 breaks out only UART, 3.3 V and GND. The E220 module's mode pins (M0/M1) and AUX are not connected to the MCU. Check the module's supply range and peak transmit current in its datasheet, since the board provides 3.3 V only.
 5. The input capacitor C2 is 100 uF. The LM2596 datasheet's typical application uses a larger value, so it can be increased in a later revision.
 6. The BNO055 SDA/SCL pins are swapped on Rev A (found in engineering review, fixed in Rev A1).
-7. 7. According to the engineering review, the J3 pin order does not match the E220 module's own pin order, so the module has to be wired with jumper wires (fixed in Rev A1).
-8. 8. Other layout points found in the review (such as crystal placement) are addressed in Rev A1; see the change log (eksikler.md) inside the Rev A1 archive.
+7. According to the engineering review, the J3 pin order does not match the E220 module's own pin order, so the module has to be wired with jumper wires (fixed in Rev A1).
+8. Other layout points found in the review (such as crystal placement) are addressed in Rev A1; see the change log (eksikler.md) inside the Rev A1 archive.
